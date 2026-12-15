@@ -18,10 +18,11 @@
 目前網站是純靜態網站，部署在 GitHub Pages。
 
 Live site:
-- https://kevinadrsss.github.io/kevin-portfolio/
+- https://kevinadrsss.github.io/
+- 舊網址 https://kevinadrsss.github.io/kevin-portfolio/ 仍可用：舊 repo 的 redirect 分支會轉到新網址（2026-12-15 搬家）
 
 GitHub repo:
-- https://github.com/kevinadrsss/kevin-portfolio
+- https://github.com/kevinadrsss/kevinadrsss.github.io
 
 ## 重要檔案與資料夾
 
@@ -135,7 +136,7 @@ git push origin main
 
 GitHub Pages 部署後，驗證：
 ```text
-https://kevinadrsss.github.io/kevin-portfolio/?v=YYYYMMDD
+https://kevinadrsss.github.io/?v=YYYYMMDD
 ```
 
 如果頁面看起來沒更新，通常是快取。
